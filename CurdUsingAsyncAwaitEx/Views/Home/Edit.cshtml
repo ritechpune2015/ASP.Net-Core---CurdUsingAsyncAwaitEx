@@ -1,0 +1,37 @@
+﻿@model CurdUsingAsyncAwaitEx.Models.Product
+<html>
+<head>
+    <title> Product Info </title>
+</head>
+<body>
+    <h2> Product Edit Form </h2>
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="ProductID" />
+        <div>
+            <label asp-for="ProductName"></label>
+            <div>
+                <input asp-for="ProductName" />
+                <span asp-validation-for="ProductName"></span>
+            </div>
+        </div>
+        <div>
+            <label asp-for="Mfgname"></label>
+            <div>
+                <input asp-for="Mfgname" />
+                <span asp-validation-for="Mfgname"></span>
+            </div>
+        </div>
+
+        <div>
+            <label asp-for="Price"></label>
+            <div>
+                <input asp-for="Price" />
+                <span asp-validation-for="Price"></span>
+            </div>
+        </div>
+
+        <input type="submit" value="Save" />
+
+    </form>
+</body>
+</html>
